@@ -1,51 +1,57 @@
-# Hi, I'm Zixuan Tang 👋
+<h1 align="center">Zixuan Tang</h1>
+<p align="center">
+  Computer Science @ Beihang University<br>
+  Incoming Direct-entry PhD Student · September 2027
+</p>
+<p align="center">
+  <a href="https://tanggger.github.io">Technical Blog</a> &nbsp;·&nbsp;
+  <a href="#research">Research</a> &nbsp;·&nbsp;
+  <a href="#selected-projects">Projects</a>
+</p>
 
-Senior undergraduate in Computer Science at **Beihang University**, and an incoming
-direct-PhD student (starting Sept 2027) in Prof. Wenge Rong's group.
+---
 
-My research interests lie in **natural language processing, information retrieval,
-LLM interpretability, and AI agents**. I am particularly interested in understanding
-*why* retrieval and language models behave the way they do, and in building agents
-that can be evaluated and trusted.
+I am a senior undergraduate in Computer Science at **Beihang University (BUAA)** and an incoming direct-entry PhD student in Prof. Wenge Rong's group.
 
-## 🔬 Current Research
+My current research focuses on **information retrieval and model interpretability**. I am also interested in **LLM agents, evaluation, and reliable AI systems**.
 
-- **Debiasing dense retrieval with sparse autoencoders** (undergraduate thesis):
-  I train a sparse autoencoder on top of a frozen dense retriever to identify
-  features associated with document-source bias, and suppress those features at
-  inference time to debias retrieval results. The main experiments show clear
-  debiasing effects; improving retrieval quality (NDCG) further is ongoing work.
-  Code will be released after paper submission / thesis defense.
+## Research
 
-## 📌 Selected Projects
+**Debiasing Dense Retrieval with Sparse Autoencoders**  
+*Undergraduate thesis · Ongoing research*
 
-- [transformer-from-scratch](https://github.com/tanggger/transformer-from-scratch) —
-  A complete Encoder-Decoder Transformer written from scratch in PyTorch, without
-  `nn.Transformer` or fused attention APIs, with terminal visualization of the
-  forward pass and attention heatmaps.
-- [digit-denoising](https://github.com/tanggger/digit-denoising) — Handwritten digit
-  image denoising with a NAFNet-based CascadedGaze network; I designed the data
-  augmentation pipeline (geometric transforms, stroke occlusion, darkening).
-  Weighted PSNR/SSIM score: 9.5001/10.
-- [BUAA_Compiler](https://github.com/tanggger/BUAA_Compiler) — A SysY compiler
-  implemented in Java for Beihang's compiler course.
+- **Problem:** Dense retrievers may exhibit document-source bias.
+- **Approach:** Train a sparse autoencoder on a frozen dense retriever, identify source-related features, and intervene on those features at inference time.
+- **Current findings:** Experiments indicate a reduction in source bias. Improvements in retrieval effectiveness (nDCG) remain under investigation.
 
-## 🏆 Highlights
+Code is not publicly available while the research is ongoing.
 
-- First Prize, Capital Challenge Cup (首都挑战杯) — lead author, intelligent
-  agents for UAV swarm ad-hoc network communication
-- Lanqiao Cup, Third Prize; awards in mathematics competitions
+## Selected Projects
 
-## 🛠️ Tech Stack
+| Project | Overview |
+| --- | --- |
+| [Transformer from Scratch](https://github.com/tanggger/transformer-from-scratch) | Educational implementation of an encoder-decoder Transformer in PyTorch, including attention, masking, and terminal-based attention visualization. |
+| [Digit Denoising](https://github.com/tanggger/digit-denoising) | Machine learning course project using a NAFNet-based CascadedGaze network. My contribution focused on data augmentation. Team evaluation score: **9.5001/10** (weighted PSNR/SSIM). |
+| [BUAA Compiler](https://github.com/tanggger/BUAA_Compiler) | SysY compiler implemented in Java as part of Beihang's compiler course. |
 
-- **Languages:** Python, Java, C/C++
-- **ML / NLP:** PyTorch, Transformers, sparse autoencoders (SAE), dense retrieval
+## Awards
+
+- **First Prize, Capital Challenge Cup (首都挑战杯)** — lead author
+- **Third Prize, Lanqiao Cup**
+- Awards in mathematics competitions
+
+## Technical Skills
+
+- **Programming:** Python, Java, C/C++
+- **Research & ML:** PyTorch, Transformers, sparse autoencoders, dense retrieval, experimental evaluation
 - **Tools:** Git, Linux, LaTeX
 
-## 📫 Contact
+## Internship Interests
 
-- GitHub: [@tanggger](https://github.com/tanggger)
-- Blog: https://tanggger.github.io
+Open to **research and algorithm internships** in Beijing or remote through August 2027, particularly in:
 
-> Looking for research internship opportunities in retrieval, LLM evaluation /
-> interpretability, and agents (Beijing / remote, available through Aug 2027).
+- Agent data and evaluation
+- Information retrieval, RAG, and NLP
+- Model interpretability
+
+For project notes and further reading, visit my [technical blog](https://tanggger.github.io).
